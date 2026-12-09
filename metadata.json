@@ -1,0 +1,6 @@
+{
+  "name": "Sada",
+  "description": "A local music player inspired by Apple Music and Xiaomi HyperOS with dynamic album artwork theming, spatial audio effects, equalizer, and smart playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

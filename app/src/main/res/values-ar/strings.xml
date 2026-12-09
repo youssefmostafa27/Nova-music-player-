@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">صدى</string>
+    <string name="notification_channel_name">تشغيل الموسيقى</string>
+    <string name="notification_channel_desc">التحكم في تشغيل المقاطع الصوتية المحلية</string>
+</resources>
